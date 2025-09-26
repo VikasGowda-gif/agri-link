@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "tomatoes",
+      "description": "A basket of fresh red tomatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1683008952375-410ae668e6b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxmcmVzaCUyMHRvbWF0b2VzfGVufDB8fHx8MTc1ODgyNjQzMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh tomatoes"
+    },
+    {
+      "id": "carrots",
+      "description": "A bunch of organic carrots with green tops.",
+      "imageUrl": "https://images.unsplash.com/photo-1663441041574-274dc77d17bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvcmdhbmljJTIwY2Fycm90c3xlbnwwfHx8fDE3NTg4MTkwNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "organic carrots"
+    },
+    {
+      "id": "lettuce",
+      "description": "A head of crisp green lettuce.",
+      "imageUrl": "https://images.unsplash.com/photo-1657411658284-b971a2212691?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmVlbiUyMGxldHR1Y2V8ZW58MHx8fHwxNzU4NzgxMTQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green lettuce"
+    },
+    {
+      "id": "potatoes",
+      "description": "A pile of freshly harvested potatoes.",
+      "imageUrl": "https://images.unsplash.com/photo-1755169593882-54a911f0a59c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXJ2ZXN0ZWQlMjBwb3RhdG9lc3xlbnwwfHx8fDE3NTg4NzgwNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "harvested potatoes"
+    },
+    {
+      "id": "strawberries",
+      "description": "A punnet of ripe red strawberries.",
+      "imageUrl": "https://images.unsplash.com/photo-1655745570225-d92558d90e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyaXBlJTIwc3RyYXdiZXJyaWVzfGVufDB8fHx8MTc1ODc5MDM1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ripe strawberries"
+    },
+    {
+      "id": "bell-peppers",
+      "description": "A mix of colorful bell peppers.",
+      "imageUrl": "https://images.unsplash.com/photo-1601648764658-cf37e8c89b70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiZWxsJTIwcGVwcGVyc3xlbnwwfHx8fDE3NTg4NzgwNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bell peppers"
+    }
+  ]
 }
